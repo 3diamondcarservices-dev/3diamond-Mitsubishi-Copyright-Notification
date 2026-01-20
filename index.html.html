@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Legal Support - Copyright Notice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', 'Google Sans', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .disclaimer {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #856404;
+        }
+
+        .notice-container {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        .google-header {
+            background: linear-gradient(135deg, #4285f4, #34a853, #fbbc05, #ea4335);
+            padding: 25px 30px;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .google-logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            font-size: 2rem;
+        }
+
+        .google-logo .blue { color: #4285f4; }
+        .google-logo .red { color: #ea4335; }
+        .google-logo .yellow { color: #fbbc05; }
+        .google-logo .green { color: #34a853; }
+
+        .header-title {
+            font-size: 1.8rem;
+            font-weight: 500;
+            letter-spacing: -0.5px;
+        }
+
+        .notice-content {
+            padding: 30px;
+        }
+
+        .recipient-info {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .recipient-info h2 {
+            color: #5f6368;
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .site-url {
+            font-size: 1.4rem;
+            color: #1a73e8;
+            font-weight: 500;
+            word-break: break-all;
+        }
+
+        .notice-message {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #4285f4;
+        }
+
+        .notice-message h3 {
+            color: #3c4043;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .notice-message p {
+            margin-bottom: 15px;
+            color: #5f6368;
+        }
+
+        .metrics-box {
+            background: linear-gradient(135deg, #f1f3f4, #e8f0fe);
+            border-radius: 10px;
+            padding: 25px;
+            margin: 30px 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .metric {
+            text-align: center;
+            padding: 15px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        .metric-value {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1a73e8;
+            margin-bottom: 5px;
+        }
+
+        .metric-label {
+            color: #5f6368;
+            font-size: 0.95rem;
+        }
+
+        .official-actions {
+            background-color: #e8f0fe;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .official-actions h3 {
+            color: #1a73e8;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+
+        .actions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .action-item {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .action-label {
+            font-weight: 500;
+            color: #3c4043;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .action-value {
+            color: #1a73e8;
+            font-weight: 500;
+        }
+
+        .appeal-link {
+            display: inline-block;
+            background-color: #1a73e8;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            margin-top: 15px;
+            transition: background-color 0.2s;
+        }
+
+        .appeal-link:hover {
+            background-color: #0d62d9;
+        }
+
+        /* Debate Section */
+        .debate-section {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            margin-top: 30px;
+        }
+
+        .debate-header {
+            background-color: #f1f3f4;
+            padding: 20px 30px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .debate-header h2 {
+            color: #3c4043;
+            font-size: 1.5rem;
+            font-weight: 500;
+        }
+
+        .debate-subtitle {
+            color: #5f6368;
+            margin-top: 5px;
+            font-size: 0.95rem;
+        }
+
+        .debate-container {
+            padding: 25px;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .chat-message {
+            max-width: 75%;
+            padding: 18px 20px;
+            border-radius: 18px;
+            position: relative;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .google-message {
+            background-color: #f1f3f4;
+            border-top-left-radius: 4px;
+            align-self: flex-start;
+            border-left: 4px solid #4285f4;
+        }
+
+        .owner-message {
+            background-color: #e8f0fe;
+            border-top-right-radius: 4px;
+            align-self: flex-end;
+            border-right: 4px solid #34a853;
+        }
+
+        .message-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .message-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .google-avatar {
+            background: linear-gradient(135deg, #4285f4, #ea4335, #fbbc05, #34a853);
+        }
+
+        .owner-avatar {
+            background-color: #34a853;
+        }
+
+        .message-sender {
+            font-weight: 500;
+            color: #3c4043;
+        }
+
+        .message-time {
+            margin-left: auto;
+            font-size: 0.8rem;
+            color: #5f6368;
+        }
+
+        .message-content {
+            color: #3c4043;
+            line-height: 1.5;
+        }
+
+        .message-hidden {
+            display: none;
+        }
+
+        .debate-controls {
+            padding: 20px 30px;
+            background-color: #f8f9fa;
+            border-top: 1px solid #eee;
+            display: flex;
+            justify-content: center;
+        }
+
+        .next-argument-btn {
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: background-color 0.2s;
+        }
+
+        .next-argument-btn:hover {
+            background-color: #0d62d9;
+        }
+
+        .next-argument-btn:disabled {
+            background-color: #9e9e9e;
+            cursor: not-allowed;
+        }
+
+        .progress-indicator {
+            text-align: center;
+            margin-top: 10px;
+            color: #5f6368;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #5f6368;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .google-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+                padding: 20px;
+            }
+            
+            .chat-message {
+                max-width: 90%;
+            }
+            
+            .metrics-box {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="disclaimer">
+        <i class="fas fa-exclamation-triangle"></i> 
+    <!-- Copyright Notice Section -->
+    <div class="notice-container">
+        <div class="google-header">
+            <div class="google-logo">
+                <span class="blue">G</span>
+                <span class="red">o</span>
+                <span class="yellow">o</span>
+                <span class="blue">g</span>
+                <span class="green">l</span>
+                <span class="red">e</span>
+            </div>
+            <h1 class="header-title">Legal Support - Copyright Notice</h1>
+        </div>
+        
+        <div class="notice-content">
+            <div class="recipient-info">
+                <h2>To: Website Owner / Administrator</h2>
+                <a href="https://3diamond-mistubishi-services.netlify.app/" class="site-url" target="_blank">
+                    https://3diamond-mistubishi-services.netlify.app/
+                </a>
+            </div>
+            
+            <div class="notice-message">
+                <h3>Notice of Trademark Infringement</h3>
+                <p>We are writing to inform you that our automated systems have detected a trademark violation on your website. The domain name "3diamond-mistubishi-services.netlify.app" infringes on the registered trademark "Mitsubishi" owned by Mitsubishi Corporation.</p>
+                <p>From our online survelance team we have noticed your website, google business account 3diamond-mistubishi-services has gained alot of popularity but due to copyright issue the name itself is an offence since you didn't notify the company by sending an email to us/p>
+                <p>You are required to change your site's name to remove any reference to the "Mitsubishi" trademark within <strong>14 days</strong> of receiving this notice. Failure to comply may result in removal of your site from search results and termination of hosting services.</p>
+            </div>
+            
+            <div class="metrics-box">
+                <div class="metric">
+                    <div class="metric-value">6,000+</div>
+                    <div class="metric-label">Total Site Visitors</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">500+</div>
+                    <div class="metric-label">User Reviews Collected</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">92%</div>
+                    <div class="metric-label">Positive User Feedback</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">4.7/5</div>
+                    <div class="metric-label">Average Rating</div>
+                </div>
+            </div>
+            
+            <div class="official-actions">
+                <h3>Required Actions & Case Information</h3>
+                <div class="actions-grid">
+                    <div class="action-item">
+                        <span class="action-label">Case Reference Number:</span>
+                        <span class="action-value">GLN-2023-4827-MIT</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="action-label">Deadline for Compliance:</span>
+                        <span class="action-value">Jan 23, 2026</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="action-label">Trademark Owner:</span>
+                        <span class="action-value">Mitsubishi Corporation</span>
+                    </div>
+                    <div class="action-item">
+                        <span class="action-label">Affected Property:</span>
+                        <span class="action-value">Site Name & Branding</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+   
+        
+        <div class="debate-container" id="debateContainer">
+            <!-- Messages will be added here dynamically -->
+            <div class="chat-message google-message">
+                <div class="message-header">
+                    <div class="message-avatar google-avatar">G</div>
+                    <span class="message-sender">Google Legal Representative</span>
+                    <span class="message-time">10:15 AM</span>
+                </div>
+                <div class="message-content">
+                    We've issued this notice because your domain name "3diamond-mistubishi-services.netlify.app" infringes on the registered trademark "Mitsubishi". Using mistubishi logo on platforms like facebook, Instagram and Titok. This creates confusion among consumers who may believe your services are officially affiliated with Mitsubishi Corporation.
+                </div>
+            </div>
+            
+            <div class="chat-message owner-message">
+                <div class="message-header">
+                    <div class="message-avatar owner-avatar">A</div>
+                    <span class="message-sender">Admin Mwaura</span>
+                    <span class="message-time">10:22 AM</span>
+                </div>
+                <div class="message-content">
+                    This is frustrating! We're being penalized for advertising our skills and services. Our site has gained significant traction with 6,000+ visitors and 500+ positive reviews. We provide genuine value to users looking for quality car-servicing especially Mistubishi brands.
+                </div>
+            </div>
+            
+            <!-- Hidden messages that will be shown one by one -->
+            <div class="chat-message google-message message-hidden">
+                <div class="message-header">
+                    <div class="message-avatar google-avatar">G</div>
+                    <span class="message-sender">Google Legal Representative</span>
+                    <span class="message-time">10:30 AM</span>
+                </div>
+                <div class="message-content">
+                    We understand your frustration, but trademark law is clear. "Mistubishi" is phonetically identical to "Mitsubishi" and capitalizes on brand recognition. Regardless of your site's traffic, we must enforce trademark policies consistently to protect intellectual property.
+                </div>
+            </div>
+            
+            <div class="chat-message owner-message message-hidden">
+                <div class="message-header">
+                    <div class="message-avatar owner-avatar">A</div>
+                    <span class="message-sender">Admin Mwaura</span>
+                    <span class="message-time">10:38 AM</span>
+                </div>
+                <div class="message-content">
+                    But there's minimal risk of confusion! We're not selling cars or electronics. We offer Car maintenance and repair. Our customers know exactly what they're getting. This feels like an unnecessary ban that will kill our growing business.
+                </div>
+            </div>
+            
+            <div class="chat-message google-message message-hidden">
+                <div class="message-header">
+                    <div class="message-avatar google-avatar">G</div>
+                    <span class="message-sender">Google Legal Representative</span>
+                    <span class="message-time">10:45 AM</span>
+                </div>
+                <div class="message-content">
+                    The issue isn't about your service quality but about naming conventions. Mitsubishi Corporation holds trademarks across multiple classes, including digital services. Allowing variations would set a precedent that undermines trademark protection globally.
+                </div>
+            </div>
+            
+            <div class="chat-message owner-message message-hidden">
+                <div class="message-header">
+                    <div class="message-avatar owner-avatar">A</div>
+                    <span class="message-sender">Admin Mwaura</span>
+                    <span class="message-time">10:52 AM</span>
+                </div>
+                <div class="message-content">
+                    Can we at least get an extension? Changing our branding will take time and we'll lose our search ranking. We've worked hard to build this community. A 14-day deadline is unreasonable when we're discussing a simple spelling difference.
+                </div>
+            </div>
+            
+            <div class="chat-message google-message message-hidden">
+                <div class="message-header">
+                    <div class="message-avatar google-avatar">G</div>
+                    <span class="message-sender">Google Legal Representative</span>
+                    <span class="message-time">11:00 AM</span>
+                </div>
+                <div class="message-content">
+                    We can consider a 7-day extension if you submit a formal appeal with a proposed new name. However, the core requirement remains: you must remove "Mistubishi" from your branding. We suggest names that reflect your actual services without referencing protected trademarks.
+                </div>
+            </div>
+
+            <div class="chat-message google-message message-hidden">
+                <div class="message-header">
+                    <div class="message-avatar google-avatar">G</div>
+                    <span class="message-sender">Google Legal Representative</span>
+                    <span class="message-time">11:10 AM</span>
+                </div>
+                <div class="message-content">
+                    We've received a notice from Mitsubishi Motors. Their customer care team has been fielding calls from users of this website. Our loyal customers have been calling us direct and not through the admin number on the website. The feedback on the garage's site has been positive; however, there is a significant point of confusion.
+                    <br><br>
+                    Multiple customers believe this garage is directly owned and operated by Mitsubishi corporate. This misinterpretation violates Mitsubishi's policy regarding dealer and independent garage branding, which requires a clear distinction to avoid implying direct manufacturer ownership.
+                    <br><br>
+                    <strong>Action Required:</strong> To resolve this, we recommend adding a prominent disclaimer to the website, and possibly to the 'About Us'
+                    <br><br>
+                    "[Garage Name] is an independent service center specializing in Mitsubishi vehicles. We are not owned or operated by Mitsubishi Motors Corporation or its affiliates."
+                    <br><br>
+                    This will enhance customer clarity while maintaining the positive reception of your services. Please implement this wording or similar at your earliest convenience. After this it will take 7 days to clear with us google and Mistubishi corporation.
+
+                </div>
+            </div>
+        </div>
+        
+        <div class="debate-controls">
+            <button id="nextArgumentBtn" class="next-argument-btn">
+                <i class="fas fa-comment-alt"></i> Show Next Discussion Point
+            </button>
+        </div>
+        
+        <div class="progress-indicator">
+            <span id="progressText">Discussion Point 2 of 6</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const debateContainer = document.getElementById('debateContainer');
+            const nextArgumentBtn = document.getElementById('nextArgumentBtn');
+            const progressText = document.getElementById('progressText');
+            
+            // Get all hidden messages
+            const hiddenMessages = document.querySelectorAll('.message-hidden');
+            let currentMessageIndex = 0;
+            const totalMessages = hiddenMessages.length;
+            
+            // Update progress text
+            function updateProgress() {
+                const shownMessages = 2 + currentMessageIndex; // Initial 2 messages + revealed ones
+                const totalPoints = 2 + totalMessages; // Initial 2 + hidden messages
+                progressText.textContent = `Discussion Point ${shownMessages} of ${totalPoints}`;
+                
+                // Disable button when all messages are shown
+                if (currentMessageIndex >= totalMessages) {
+                    nextArgumentBtn.disabled = true;
+                    nextArgumentBtn.innerHTML = '<i class="fas fa-check"></i> All Discussion Points Shown';
+                }
+            }
+            
+            // Show next discussion point
+            nextArgumentBtn.addEventListener('click', function() {
+                if (currentMessageIndex < totalMessages) {
+                    // Show the next hidden message
+                    hiddenMessages[currentMessageIndex].classList.remove('message-hidden');
+                    hiddenMessages[currentMessageIndex].style.animation = 'fadeIn 0.3s ease-in-out';
+                    
+                    // Scroll to the new message
+                    hiddenMessages[currentMessageIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    
+                    // Increment index
+                    currentMessageIndex++;
+                    
+                    // Update progress
+                    updateProgress();
+                }
+            });
+            
+            // Initialize progress
+            updateProgress();
+        });
+    </script>
+<footer>
+    <p>&copy; 2026 Google Legal Support</p>
+    <a href="https://3diamond-mistubishi-services.netlify.app/" target="_blank" style="color: #1a73e8; text-decoration: none; font-weight: 500;">
+        Visit Our Site
+    </a>
+</footer>
+</body>
+</html>
